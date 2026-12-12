@@ -2,8 +2,8 @@
   "hero": {
     "welcome": "Welcome to my workspace",
     "greeting": "Hi, I'm",
-    "subtitle": "Applied AI Engineer — Agentic AI · MCP · RAG · AWS",
-    "description": "Agentic AI, MCP servers and RAG — taken from prototype to production on AWS and Kubernetes.",
+    "subtitle": "Applied AI Engineer · Forward Deployed Engineer — Agentic AI · MCP · RAG · AWS",
+    "description": "5 years in software engineering, 2.5+ forward-deployed. I ship agentic AI, MCP servers and RAG from prototype to production on AWS and Kubernetes.",
     "availability": "Hyderabad, India · Open to relocation",
     "downloadCv": "Download Resume",
     "tryOneAgent": "Try One Agent",
@@ -14,7 +14,7 @@
     "heading": "About Me",
     "nameLabel": "Name",
     "titleLabel": "Title",
-    "aboutLabel": "How I work as an FDE",
+    "aboutLabel": "Profile",
     "approachEyebrow": "Approach",
     "approachDescription": "Three habits that shape how I take AI work from a conversation to something teams can run in production.",
     "educationLabel": "Education",
@@ -25,23 +25,24 @@
   "name": "Kiran Avinash Sode",
   "title": "Applied AI Engineer | Forward Deployed Engineer",
   "bioParagraphs": [
-    "I'm an Applied AI Engineer and Forward Deployed Engineer (FDE) with 5 years in software engineering — the last 2+ forward-deployed — building production Generative AI and full-stack applications end to end. I embed with sales, business and data teams to ship enterprise AI products from proof-of-concept through deployment, evaluation and iteration, hardening the LLM workflows and the Kubernetes and serverless AWS platforms underneath them. Strong across agentic AI, MCP, RAG and LLM evaluation."
+    "Applied AI Engineer and Forward Deployed Engineer with 5 years in software engineering — the last 2.5+ forward-deployed — building production Generative AI and full-stack applications end to end. I embed with sales, business and data teams to ship enterprise AI products from proof of concept through deployment, evaluation and iteration. Strong across agentic AI, MCP, RAG and LLM evaluation.",
+    "I also designed, engineered and run One Agent (get1agent.com) end to end — my own multi-tenant, serverless AI platform on AWS."
   ],
   "metrics": [
     {
       "label": "Years Experience",
-      "value": "5+",
-      "description": "GenAI & full-stack systems"
+      "value": "5",
+      "description": "Software engineering"
     },
     {
       "label": "Years as an FDE",
-      "value": "2+",
-      "description": "Forward-deployed with product & sales"
+      "value": "2.5+",
+      "description": "Forward-deployed with sales & product"
     },
     {
       "label": "AI Products Shipped",
-      "value": "5+",
-      "description": "Agents, MCP servers & RAG"
+      "value": "5",
+      "description": "Enterprise agents, MCP servers & RAG"
     }
   ],
   "socialLinks": [
@@ -59,6 +60,6 @@
   "email": "kiranavinash.sode@gmail.com",
   "emailLabel": "Email",
   "connect": {
-    "text": "Based in Hyderabad, India — open to relocation (Netherlands, Japan) and global remote. Always happy to talk AI products, agent platforms, or FDE roles."
+    "text": "Based in Hyderabad, India — open to relocation and global remote. Happy to talk AI products, agent platforms or FDE roles."
   }
 }

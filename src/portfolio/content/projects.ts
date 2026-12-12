@@ -7,6 +7,7 @@ export interface ProjectItem {
   title: string;
   company?: string;
   summary: string;
+  metric?: string;
   bullets: string[];
   imageUrl?: string;
   topSkills: string[];

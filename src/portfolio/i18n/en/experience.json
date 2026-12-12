@@ -2,7 +2,7 @@
   "section": {
     "eyebrow": "Career Timeline",
     "heading": "Professional Experience",
-    "description": "A compact overview of the teams I've helped build, the products I've shipped, and the measurable outcomes I've delivered.",
+    "description": "Five years of teams, products and measurable outcomes — from forward-deployed discovery to production.",
     "readMore": "Read more",
     "close": "Close",
     "roleAndResponsibilities": "Role & Responsibilities",
@@ -11,21 +11,20 @@
   "items": [
     {
       "id": "exp-1",
-      "roleOrDegree": "Engineer II, Forward Deployed (AI)",
-      "organization": "S&P Global — Commodity Insights (Energy)",
+      "roleOrDegree": "Engineer II (AI)",
+      "organization": "S&P Global",
       "period": "Mar 2025 – Present",
       "description": [
-        "Forward-deployed technical lead for a team of 4 across Pitch Intel, Chat AI, RAPID and the MCP Playground — owning discovery, architecture and delivery, embedded with business and engineering.",
-        "Pitch Intel, an agentic sales-intelligence platform, cut pitch-report preparation from ~3 days to ~30 minutes.",
-        "Chat AI MCP server adopted by 200+ customers; RAPID turned 300+ APIs into one MCP toolset and lifted LLM API-selection accuracy from ~85% to 95%+."
+        "Leading the AI Enablement team (4 engineers); owning architecture and delivery from PoC to production across agent, API and UI layers.",
+        "Pitch Intel cut S&P Energy pitch prep from 3 days to 30 minutes and is used by 200+ sales reps in production.",
+        "Chat AI MCP serves 10,000+ users and cut SME review cycles by 90%; RAPID exposes 300+ APIs through four tools, lifting LLM API-selection accuracy from 85% to 95%+."
       ],
       "tags": [
+        "AWS",
         "Python",
         "LangChain",
-        "LangGraph",
         "FastMCP",
         "OpenSearch",
-        "pgvector",
         "FastAPI",
         "React",
         "PostgreSQL",
@@ -35,23 +34,26 @@
         "LangSmith"
       ],
       "roleAndResponsibilities": [
-        "Lead a forward-deployed team of 4 engineers, embedded with business and engineering, across the agent, API and UI layers.",
-        "Run technical discovery and solution scoping with sales, commercial-pricing and product teams, then own the build through production releases.",
-        "Drive executive demos to technical architects and tower heads, mentor engineers, and own platform delivery for 15+ microservices including Helm packaging, Kubernetes upgrades, security hardening and production releases."
+        "Leading the AI Enablement team (4 engineers); owning architecture and delivery, from PoC to production across agent, API and UI layers.",
+        "Partnered with sales, business and data teams; lead demos for architects and VPs and mentored junior engineers across teams.",
+        "Own platform delivery for 15+ microservices including Helm packaging, Kubernetes upgrades, security hardening and production releases."
       ],
       "projectHighlights": [
-        "Pitch Intel — agentic sales-intelligence platform with a drag-and-drop workflow builder, a shared agent gallery with RBAC, and research-backed reports delivered as infographics, HTML, PDF and PowerPoint.",
-        "Chat AI MCP Server — customer-facing MCP server exposing the SPGCI Python SDK, adopted by 200+ customers across MS Copilot, Claude and Databricks; LLM-generated code execution for structured data and AIRD APIs for unstructured data cut SME review cycle time by 90% by reusing the existing retrieval path.",
-        "RAPID MCP Server — 300+ APIs behind four tools (instructions, search, metadata, execute) with no microservice changes, saving hundreds of engineering hours; search-and-rerank discovery took API selection accuracy from ~85% to 95%+.",
-        "Evaluation pipelines — public distributed traces, golden datasets, annotation queues and LLM-as-a-judge frameworks via the LangSmith API, enhancing observability and capturing SME scores directly within the platform.",
-        "MCP Playground — initiated and now used by 5+ engineering teams to test servers against multiple models with real queries, plus a consistency framework that compares tool calls and arguments across repeated runs and scores release confidence.",
+        "Pitch Intel — planner-led agentic workflows that research Salesforce, web and proprietary data to draft cited, research-backed pitches; used by 200+ sales reps and cut pitch prep from ~3 days to ~30 minutes.",
+        "Pitch builder — RBAC drag-and-drop builder with HTML/PDF/PPTX export, letting sales teams configure reusable research pitch pipelines.",
+        "Evaluations — LangSmith distributed traces, golden datasets, Replay, A/B testing, LLM-as-a-judge and SME scoring.",
+        "Chat AI MCP — exposed the SPGCI Python SDK and AIRD APIs as MCP tools for Copilot, Claude and Databricks, enabling governed, reusable data access.",
+        "Chat AI execution — enabled assistants to run LLM-generated spgci-pysdk Python for structured data retrieval, reusing established and tested methods; served 10,000+ users and cut SME review cycles by 90%.",
+        "RAPID AI MCP — four tools for instructions, search, metadata and execution across 300+ RAPID APIs, without modifying upstream services.",
+        "RAPID discovery — retrieval and model-based reranking to improve endpoint discovery and reliable invocations; lifted LLM API-selection accuracy from 85% to 95%+.",
+        "MCP Playground — cross-model scorer for tool selection and arguments; now the pre-release gate for 5+ engineering teams.",
         "API Platform — moved 15+ microservices from raw Kubernetes manifests to Helm charts (~25% less deploy-day friction), fixed critical vulnerabilities, purged hardcoded secrets from git history across 10 repositories, and instrumented OpenSearch dashboards over cluster events and metrics."
       ]
     },
     {
       "id": "exp-2",
-      "roleOrDegree": "Consultant, Forward Deployed — client: Shutterfly LLC, USA",
-      "organization": "Genpact",
+      "roleOrDegree": "Consultant (AI)",
+      "organization": "Genpact · Shutterfly",
       "period": "Feb 2024 – Mar 2025",
       "description": [
         "Built a Text2SQL chat app so the product team could query orders, complaints and products in natural language, cutting ad-hoc data-team requests by ~25%.",
@@ -86,7 +88,7 @@
     },
     {
       "id": "exp-3",
-      "roleOrDegree": "Jr. Full Stack Engineer",
+      "roleOrDegree": "Full Stack Engineer",
       "organization": "Creditsafe Technology",
       "period": "Oct 2021 – Feb 2024",
       "description": [

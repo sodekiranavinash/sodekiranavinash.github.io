@@ -57,13 +57,13 @@ export const Navbar: React.FC = () => {
         <div className="flex h-16 items-center justify-between gap-6">
           <NavBrand />
 
-          <div className="hidden items-center gap-8 md:flex">
+          <div className="hidden items-center gap-8 lg:flex">
             <NavLinks items={navItems} onNavigate={handleNavClick} className="items-center gap-6" />
             <span className="h-4 w-px bg-[var(--border)]" />
             <NavControls />
           </div>
 
-          <div className="flex items-center gap-2 md:hidden">
+          <div className="flex items-center gap-2 lg:hidden">
             <NavControls />
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -83,7 +83,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="nav-shell overflow-hidden border-t md:hidden"
+            className="nav-shell overflow-hidden border-t lg:hidden"
           >
             <Container className="py-4">
               <NavLinks

@@ -9,6 +9,7 @@ interface Project {
   title: string;
   company?: string;
   summary: string;
+  metric?: string;
   bullets?: string[];
   topSkills?: string[];
   liveUrl?: string;
@@ -67,6 +68,11 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
           <h3 className="font-display text-base font-semibold text-fg">{project.title}</h3>
           {isPersonal && project.company ? (
             <span className="mono-label tracking-[0.12em] uppercase">{project.company}</span>
+          ) : null}
+          {project.metric ? (
+            <span className="inline-flex items-center rounded-md border border-default bg-[var(--accent-soft)] px-2 py-0.5 font-mono text-xs text-[var(--accent)]">
+              {project.metric}
+            </span>
           ) : null}
         </div>
 

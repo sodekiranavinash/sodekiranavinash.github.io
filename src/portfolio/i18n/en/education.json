@@ -2,13 +2,13 @@
   "section": {
     "eyebrow": "Academic Background",
     "heading": "Education",
-    "description": "Degrees and programs that shaped my technical foundation and design thinking."
+    "description": "The academic foundation behind the systems and product work."
   },
   "items": [
     {
       "id": "edu-1",
-      "degree": "Bachelor of Technology (B.Tech)",
-      "organization": "Jawaharlal Nehru Technological University Kakinada (JNTUK)",
+      "degree": "Bachelor of Technology (Mechanical Engineering)",
+      "organization": "Jawaharlal Nehru Technological University (JNTU), Kakinada",
       "college": "Chaitanya Institute of Science and Technology (CIST), Kakinada",
       "period": "2021"
     }

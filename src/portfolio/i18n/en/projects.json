@@ -2,7 +2,7 @@
   "section": {
     "eyebrow": "Selected Work",
     "heading": "Featured Work",
-    "description": "Personal products I build end to end, and professional platforms I have shipped and scaled with teams.",
+    "description": "One personal platform and the professional products I've shipped and scaled with teams.",
     "personal": "Personal Projects",
     "professional": "Professional Projects",
     "live": "LIVE",
@@ -20,27 +20,29 @@
       "title": "One Agent",
       "company": "get1agent.com",
       "category": "personal",
-      "summary": "A fully serverless, multi-tenant AWS platform for building, running and sharing agents, MCP tools and RAG pipelines. Ships an AI-assisted MCP server builder, an evaluation lab with LLM judges and annotation queues, Bedrock Guardrails, an agent marketplace and a skills catalog.",
+      "summary": "My own multi-tenant, serverless AI platform on AWS — design, deploy, evaluate and ship agents with retrieval, tools, skills, workflows and evals.",
       "bullets": [
-        "Agent runtime with a planner, long-term memory, context compression and human-in-the-loop interrupts, with inline citations.",
-        "Multi-agent workflow builder: deterministic Graph and dynamic Swarm orchestration with a live run timeline.",
-        "Citing RAG: hybrid semantic + BM25 search fused with RRF, Bedrock Rerank and small-to-big retrieval."
+        "12+ serverless AWS services, with agents, retrieval, tools, skills, workflows and evals in one place.",
+        "Graph and swarm orchestration from one config; a host agent plans, dispatches members in parallel and synthesizes.",
+        "Hybrid RAG with RRF-fused BM25 and S3 Vectors ANN, plus parent hydration for citations."
       ],
       "fullDetails": [
-        "Multi-tenant serverless platform on AWS Lambda and Bedrock AgentCore where users build and share knowledge bases, agents, workflows, skills and tools, with per-user quotas and a KMS-encrypted, operator-blind BYOK vault.",
-        "Agent runtime: a planner that decomposes requests into sub-queries and todo steps, long-term memory, context compression, human-in-the-loop interrupts, and a chat with inline citations and feedback (Strands Agents + Bedrock AgentCore).",
-        "Workflow builder on Strands Agents: deterministic Graph and dynamic Swarm orchestration — coordinator host, parallel execution, per-node overrides and a live run timeline.",
-        "MCP layer: five servers (knowledge, code interpreter, web fetch, browser, custom tools), an OAuth 2.0 broker for third-party servers and policy-checked AgentCore Gateway routing — plus an AI-assisted builder that generates and sandbox-tests custom MCP servers in microVMs.",
-        "Retrieval that cites its sources: event-driven ingestion (PDF, DOCX, XLSX), hybrid semantic + keyword search (Titan embeddings in S3 Vectors, BM25) fused with RRF, Bedrock Rerank, small-to-big retrieval and page/sheet citations.",
-        "Quality and operations: trace replay with A/B model runs, datasets and annotation queues, Ragas-aligned LLM judges, signed trace links, Bedrock Guardrails, OpenTelemetry into CloudWatch/X-Ray, AI-credit budgets and cost levers (prompt caching, semantic cache)."
+        "Platform — built on 12+ serverless AWS services where users compose agents, retrieval, tools, skills, workflows and evaluation.",
+        "Orchestration — Graph and Swarm from one config; a host agent plans, dispatches members in parallel and synthesizes the result.",
+        "RAG pipeline — four-stage serverless ingestion, then hybrid retrieval RRF-fuses BM25 with S3 Vectors ANN and hydrates parents for citations.",
+        "MCP tools — seven built-in servers plus web search behind one signed gateway, with OAuth-PKCE and registry discovery for remote servers.",
+        "Custom tools — chat-to-code MCP builder: generated Python, diff review, schema validation and a sandboxed test run before save.",
+        "Skills — progressive disclosure of marketplace skills: name and description in the prompt, full instructions on demand.",
+        "Memory & guardrails — AgentCore memory with relevance-bounded injection, plus Bedrock guardrails and policy-gated tool calls.",
+        "Evals — RAGAS retrieval and generation metrics, LLM-as-a-judge, A/B model runs, and deterministic tool precision, recall and F1."
       ],
       "topSkills": [
         "AWS Lambda",
         "Bedrock AgentCore",
         "Strands Agents",
-        "MCP server builder",
-        "Bedrock Guardrails",
-        "Evaluation lab"
+        "MCP servers",
+        "RAG pipeline",
+        "Evals"
       ],
       "allSkills": [
         "Python",
@@ -52,15 +54,16 @@
         "S3 Vectors",
         "DynamoDB",
         "RAG (hybrid search, RRF, reranking)",
-        "Code interpreter",
+        "AgentCore Memory",
+        "Ragas",
         "OpenTelemetry",
         "React",
-        "GitHub Actions",
         "Terraform"
       ],
       "liveUrl": "https://www.get1agent.com/",
       "sourceUrl": "https://github.com/sodekiranavinash/get1agent",
-      "architectureUrl": "https://www.get1agent.com/architecture"
+      "architectureUrl": "https://www.get1agent.com/architecture",
+      "metric": "12+ AWS services"
     }
   ],
   "professional": [
@@ -69,58 +72,61 @@
       "title": "Pitch Intel",
       "company": "S&P Global",
       "category": "professional",
-      "summary": "Agentic sales-intelligence platform that turns research into ready-to-send pitch material. It cuts pitch-report preparation from ~3 days to ~30 minutes, with a drag-and-drop agent workflow builder and multi-format output.",
+      "summary": "Agentic sales-intelligence platform that turns research into ready-to-send pitch material. Used by 200+ sales reps and cuts pitch prep from ~3 days to ~30 minutes.",
       "bullets": [
-        "Cuts pitch-report preparation from ~3 days to ~30 minutes.",
-        "Drag-and-drop builder for composing agentic workflows from reusable agents, with a shared gallery and RBAC.",
-        "Delivers reports as infographics, HTML, PDF and PowerPoint."
+        "Cut S&P Energy pitch prep from ~3 days to ~30 minutes.",
+        "Used by 200+ sales reps in production.",
+        "RBAC drag-and-drop builder with HTML, PDF and PPTX export.",
+        "LangSmith evals: golden datasets, Replay, A/B testing and LLM-as-a-judge."
       ],
-      "caseStudy": "Sales and commercial-pricing teams were spending days gathering public information, proprietary company data and past history before a pitch. The goal was to cut that time with AI-generated, research-backed pitch material.",
+      "caseStudy": "Sales and business teams were spending days gathering public information, proprietary company data and past history before a pitch. The goal was to cut that time with cited, research-backed pitch material.",
       "fullDetails": [
         "Planner agent plus specialised sub-agents (web research, current packages, battlecards, pitch generation) orchestrated into a single workflow.",
-        "Drag-and-drop UI to compose workflows from reusable agents, publish them to a shared gallery, and manage access with role-based access control.",
-        "Reports grounded in approved web sources, proprietary company data and sales MCP servers, delivered as infographics, HTML, PDF and PowerPoint.",
+        "Planner-led workflows research Salesforce, web and proprietary data to draft cited, research-backed pitches.",
+        "RBAC drag-and-drop builder with HTML, PDF and PPTX export, letting sales teams configure reusable research pitch pipelines.",
+        "LangSmith evaluations using distributed traces, golden datasets, Replay, A/B testing, LLM-as-a-judge and SME scoring.",
         "Any MCP server and its tools can be plugged into a workflow."
       ],
       "topSkills": [
-        "LangGraph",
+        "LangChain",
         "FastAPI",
         "React",
         "OpenSearch",
         "PostgreSQL",
-        "Kubernetes"
+        "LangSmith"
       ],
       "allSkills": [
         "Python",
-        "LangGraph",
+        "LangChain",
         "FastAPI",
         "FastMCP",
         "React",
-        "OpenSearch vector search",
+        "OpenSearch",
         "AWS Bedrock",
         "Kubernetes",
         "S3",
         "PostgreSQL",
         "LangSmith"
-      ]
+      ],
+      "metric": "3 days → 30 min"
     },
     {
       "id": "prof-2",
-      "title": "Chat AI MCP Server",
+      "title": "Chat AI MCP",
       "company": "S&P Global",
       "category": "professional",
-      "summary": "Customer-facing MCP server exposing the SPGCI Python SDK for structured and unstructured data. Adopted by 200+ customers across MS Copilot, Claude and Databricks, cutting SME review cycle time by 90% by reusing the existing retrieval path.",
+      "summary": "Customer-facing MCP server exposing the SPGCI Python SDK and AIRD APIs. Serves 10,000+ users across Copilot, Claude and Databricks, and cut SME review cycles by 90%.",
       "bullets": [
-        "Adopted by 200+ customers across MS Copilot, Claude and Databricks.",
-        "Executes LLM-generated SDK code for structured data and AIRD APIs for unstructured data.",
-        "Cut SME review cycle time by 90% by reusing the existing retrieval path."
+        "Serves 10,000+ users across Copilot, Claude and Databricks.",
+        "Exposes the SPGCI Python SDK and AIRD APIs as governed, reusable MCP tools.",
+        "Cut SME review cycles by 90% by reusing the established retrieval path."
       ],
-      "caseStudy": "The business wanted to offer MCP as a service to customers without losing the accuracy and reliability of the existing Chat AI product, and without repeating SME evaluation for every new tool.",
+      "caseStudy": "The business wanted to offer MCP as a service without losing the accuracy and reliability of the existing Chat AI product, and without repeating SME evaluation for every new tool.",
       "fullDetails": [
-        "Five MCP tools covering structured and unstructured retrieval for the customer-facing Chat AI team.",
-        "LLM-generated code execution in an isolated sandbox (AgentCore Code Interpreter) for structured data.",
-        "AIRD (AI-Ready Data) APIs for unstructured data, reusing the team's core prompts and retrieval path for answer parity — cutting SME review cycle time by 90%.",
-        "URL parameters and environment variables make it easy to onboard additional datasets."
+        "Exposed the SPGCI Python SDK and AIRD APIs as MCP tools for Copilot, Claude and Databricks, enabling governed, reusable data access.",
+        "Enabled assistants to execute LLM-generated spgci-pysdk Python for structured data retrieval, reusing established and tested methods.",
+        "AIRD (AI-Ready Data) APIs for unstructured data, reusing the team's core prompts and retrieval path for answer parity — cutting SME review cycles by 90%.",
+        "Served 10,000+ users; URL parameters and environment variables make onboarding additional datasets easy."
       ],
       "topSkills": [
         "FastMCP",
@@ -138,25 +144,26 @@
         "MCP protocol",
         "REST APIs",
         "Kubernetes"
-      ]
+      ],
+      "metric": "10,000+ users"
     },
     {
       "id": "prof-3",
-      "title": "RAPID MCP Server",
+      "title": "RAPID AI MCP",
       "company": "S&P Global",
       "category": "professional",
-      "summary": "Turns a 300+ API surface into a single MCP interface — searchable and executable with no microservice changes. A search-and-rerank strategy lifted LLM API-selection accuracy from ~85% to 95%+.",
+      "summary": "Turns a 300+ API surface into one MCP interface — searchable and executable with no microservice changes. Retrieval and model-based reranking lifted API-selection accuracy from 85% to 95%+.",
       "bullets": [
         "Four tools (instructions, search, metadata, execute) cover the whole API surface.",
-        "No microservice code changes — saving hundreds of engineering hours.",
-        "Search-and-rerank discovery lifted API-selection accuracy from ~85% to 95%+."
+        "No microservice code changes, with strong scalability across the API estate.",
+        "Retrieval and model-based reranking lifted API-selection accuracy from 85% to 95%+."
       ],
       "caseStudy": "RAPID microservices are generated and deployed by an automation framework. The business wanted the same treatment for MCP — hundreds of APIs exposed as tools without touching microservice code.",
       "fullDetails": [
         "Owned the MCP architecture end to end: 300+ APIs exposed through four tools (instructions, search, metadata, execute).",
-        "Search-and-rerank discovery strategy — the model searches the toolset, reviews the top-k candidates, then executes the right endpoint.",
-        "Zero microservice changes, saving hundreds of engineering hours; LLM API-selection accuracy improved from ~85% to 95%+.",
-        "Now widely used across internal AI applications."
+        "Retrieval and model-based reranking improve endpoint discovery, use context efficiently and boost reliable API invocations.",
+        "Zero microservice changes, scaling across the whole API estate; LLM API-selection accuracy improved from 85% to 95%+.",
+        "MCP Playground, launched alongside it, is now the pre-release gate for 5+ engineering teams."
       ],
       "topSkills": [
         "FastMCP",
@@ -174,14 +181,15 @@
         "AWS",
         "Kubernetes",
         "OpenSearch"
-      ]
+      ],
+      "metric": "85% → 95%+"
     },
     {
       "id": "prof-4",
       "title": "MCP Playground",
       "company": "S&P Global",
       "category": "professional",
-      "summary": "Playground for testing MCP servers against multiple models with real queries before production. Now used by 5+ engineering teams, with a consistency framework that scores release confidence.",
+      "summary": "Cross-model scorer for tool selection and arguments. Now the pre-release gate for 5+ engineering teams, scoring release confidence before production.",
       "bullets": [
         "Used by 5+ engineering teams to validate servers against multiple models.",
         "Streams tool-call events live so teams can see exactly what the model did.",
@@ -211,7 +219,8 @@
         "Evaluation",
         "PostgreSQL",
         "Kubernetes"
-      ]
+      ],
+      "metric": "5+ teams"
     },
     {
       "id": "prof-5",
@@ -247,7 +256,8 @@
         "OpenSearch",
         "Kong API Gateway",
         "Security hardening"
-      ]
+      ],
+      "metric": "15+ services"
     },
     {
       "id": "prof-6",
@@ -283,7 +293,8 @@
         "Azure OpenAI",
         "Oracle DB",
         "AWS EC2"
-      ]
+      ],
+      "metric": "−25% requests"
     },
     {
       "id": "prof-7",
@@ -319,7 +330,8 @@
         "Docker",
         "AWS EC2",
         "Jenkins"
-      ]
+      ],
+      "metric": "+50% throughput"
     },
     {
       "id": "prof-8",
@@ -354,7 +366,8 @@
         "Erlang OTP",
         "Python subprocess",
         "AWS EC2"
-      ]
+      ],
+      "metric": "−$10K / incident"
     },
     {
       "id": "prof-9",
@@ -391,11 +404,12 @@
         "AWS ECS / Lambda / S3",
         "Terraform",
         "Azure Pipelines"
-      ]
+      ],
+      "metric": "+35% retention"
     },
     {
       "id": "prof-10",
-      "title": "Global Data Editing Tool",
+      "title": "Data Governance App",
       "company": "Creditsafe",
       "category": "professional",
       "summary": "Data governance app to correct inaccurate and redundant company data across entities. Flask editing workflows raised data quality from ~85% to ~95%, with audited edits pushed back to production.",
@@ -427,7 +441,8 @@
         "PostgreSQL",
         "AWS ECS / S3",
         "Terraform"
-      ]
+      ],
+      "metric": "85% → 95% quality"
     }
   ]
 }

@@ -2,13 +2,13 @@
   "section": {
     "eyebrow": "Recognition",
     "heading": "Awards & Recognition",
-    "description": "A few moments where the work was recognized by the teams and clients I built it with."
+    "description": "Recognition from the teams and clients I built with."
   },
   "items": [
     {
       "id": "award-1",
-      "title": "Recognition Program",
-      "issuer": "S&P Global Energy",
+      "title": "Energy Recognition Program",
+      "issuer": "S&P Global",
       "year": "2026"
     },
     {

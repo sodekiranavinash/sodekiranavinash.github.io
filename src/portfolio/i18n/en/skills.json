@@ -1,61 +1,133 @@
 {
   "section": {
-    "eyebrow": "Core strengths",
+    "eyebrow": "Technical Stack",
     "heading": "Skills & Expertise",
-    "description": "The stacks I reach for across agentic AI, full-stack delivery, and cloud platform engineering."
+    "description": "Core strengths across agentic AI, retrieval and LLMOps, full-stack delivery and AWS platform engineering."
   },
   "categories": [
     {
-      "categoryName": "AI & Agentic",
+      "categoryName": "Agentic AI",
       "skills": [
-        { "name": "Agentic AI" },
-        { "name": "Agent Harnesses" },
-        { "name": "Multi-Agent Orchestration" },
-        { "name": "LangChain / LangGraph" },
-        { "name": "Strands" },
-        { "name": "Tool Calling" },
-        { "name": "MCP Servers & Clients" },
-        { "name": "OAuth 2.0" },
-        { "name": "RAG (hybrid search, reranking)" },
-        { "name": "Embeddings" },
-        { "name": "Vector Search" },
-        { "name": "pgvector" },
-        { "name": "OpenSearch Vector DB" },
-        { "name": "Prompt & Context Engineering" },
-        { "name": "Evaluation & Guardrails" },
-        { "name": "LLM Judges (Ragas)" },
-        { "name": "LangSmith" }
+        {
+          "name": "Multi-Agent Orchestration"
+        },
+        {
+          "name": "LangChain"
+        },
+        {
+          "name": "LangGraph"
+        },
+        {
+          "name": "Strands"
+        },
+        {
+          "name": "Tool Calling"
+        },
+        {
+          "name": "Model Context Protocol (MCP)"
+        }
+      ]
+    },
+    {
+      "categoryName": "Retrieval & LLMOps",
+      "skills": [
+        {
+          "name": "RAG"
+        },
+        {
+          "name": "Hybrid Search"
+        },
+        {
+          "name": "Embeddings"
+        },
+        {
+          "name": "Reranking"
+        },
+        {
+          "name": "OpenSearch"
+        },
+        {
+          "name": "pgvector"
+        },
+        {
+          "name": "Evaluation"
+        },
+        {
+          "name": "Ragas"
+        },
+        {
+          "name": "LangSmith"
+        }
       ]
     },
     {
       "categoryName": "Full Stack",
       "skills": [
-        { "name": "Python (FastAPI, Flask)" },
-        { "name": "React (TypeScript)" },
-        { "name": "JavaScript" },
-        { "name": "REST APIs" },
-        { "name": "PostgreSQL" },
-        { "name": "Oracle DB" },
-        { "name": "SQLAlchemy" },
-        { "name": "RabbitMQ" },
-        { "name": "Celery" },
-        { "name": "Docker" }
+        {
+          "name": "Python"
+        },
+        {
+          "name": "FastAPI"
+        },
+        {
+          "name": "React"
+        },
+        {
+          "name": "TypeScript"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "Oracle DB"
+        },
+        {
+          "name": "SQLAlchemy"
+        },
+        {
+          "name": "REST APIs"
+        },
+        {
+          "name": "Redis"
+        },
+        {
+          "name": "Serverless"
+        }
       ]
     },
     {
       "categoryName": "Cloud & Platform",
       "skills": [
-        { "name": "AWS - Lambda, ECS, Bedrock, AgentCore" },
-        { "name": "API Gateway & Step Functions" },
-        { "name": "SQS, EventBridge, S3 Vectors" },
-        { "name": "DynamoDB" },
-        { "name": "Kubernetes" },
-        { "name": "Helm" },
-        { "name": "Kong API Gateway" },
-        { "name": "Terraform" },
-        { "name": "CI/CD (GitHub Actions, Jenkins)" },
-        { "name": "Observability (OpenTelemetry, CloudWatch)" },
-        { "name": "KMS" }
+        {
+          "name": "AWS"
+        },
+        {
+          "name": "Lambda"
+        },
+        {
+          "name": "Bedrock"
+        },
+        {
+          "name": "AgentCore"
+        },
+        {
+          "name": "Kubernetes"
+        },
+        {
+          "name": "Docker"
+        },
+        {
+          "name": "Terraform"
+        },
+        {
+          "name": "OpenTelemetry"
+        },
+        {
+          "name": "CI/CD"
+        },
+        {
+          "name": "Observability"
+        }
       ]
     }
   ]

@@ -25,7 +25,9 @@ export const NavBrand: React.FC = () => {
       <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-strong font-mono text-xs font-semibold text-fg transition-colors group-hover:border-[var(--fg-secondary)] group-hover:text-[var(--accent)]">
         {initials}
       </span>
-      <span className="font-display text-sm font-semibold text-fg">{bundle.about.name}</span>
+      <span className="whitespace-nowrap font-display text-sm font-semibold text-fg">
+        {bundle.about.name}
+      </span>
     </Link>
   );
 };

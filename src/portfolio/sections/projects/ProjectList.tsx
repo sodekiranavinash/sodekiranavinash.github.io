@@ -6,6 +6,7 @@ interface Project {
   title: string;
   company?: string;
   summary: string;
+  metric?: string;
   bullets?: string[];
   topSkills?: string[];
   liveUrl?: string;
